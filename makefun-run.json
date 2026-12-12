@@ -6,7 +6,7 @@
   "entrypoint": "main.py",
   "command": "python3 main.py",
   "output": "/output/entry.txt",
-  "transcript": "transcript.md",
+  "transcript": "transcript.json",
   "license": "MIT",
   "date": "2026-12-12"
 }
